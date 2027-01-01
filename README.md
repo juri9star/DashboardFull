@@ -31,6 +31,23 @@
 2. اكتبي اسمك (اختياري).
 3. اضغطي **البدء بعالم فارغ** وابدئي بأشيائك.
 
+## أشياء تسهّل عليك
+
+- **خانة ذكية:** الصقي أي رابط، والتطبيق يضعه في قسمه المناسب.
+- **رتّبيه لي:** اختاري ما يهمك، ويرتّب الأقسام على أساسه.
+- **ذوقي:** يلاحظ ما تحبين من كتب وأفلام وأماكن ويقترح عليك، بعدّ بسيط في جهازك.
+- **الوضع الداكن:** زر القمر فوق، أو مثل إعداد الجوال.
+
+## ربط تطبيقاتك
+
+كل تطبيق له مكان في قسمه:
+
+- **روابط تعمل داخل التطبيق:** Spotify و YouTube و Pinterest.
+- **ملفات تصدّرينها وتضيفينها:** Goodreads و StoryGraph و Letterboxd و IMDb و Google Maps و Google Calendar. وبطاقات Quizlet و Anki باللصق.
+- **تصدير:** كتبك وأفلامك وأماكنك ومهامك وبطاقاتك تخرج في أي وقت.
+- الملفات تُقرأ في جهازك ولا تُرفع، والتحديث ليس تلقائيًا.
+- لا تضعي كلمات مرور أو أرقام بطاقات أو روابط ملفات خاصة.
+
 ## تبين تعدلين التصميم نفسه؟
 
 سوي نسختك من المشروع: اضغطي **Fork** فوق في هذه الصفحة، ثم من نسختك **Settings** ثم **Pages** واختاري `main` ثم **Save**. تعديلاتك تكون على نسختك فقط.
@@ -55,6 +72,8 @@ A cozy planner, journal, vision board and wheel of life, in a small pixel world 
 - **iPhone:** copy the link, paste it in Safari, tap Share, then Add to Home Screen.
 - **Android:** open the link in Chrome, tap the three dots, then Add to Home screen or Install app.
 - **First time:** everything you see is an example. Tap **Example entries**, then **Start with an empty world**.
+- **Connect your apps:** paste Spotify, YouTube and Pinterest links, or bring in files from Goodreads, StoryGraph, Letterboxd, IMDb, Google Maps and Google Calendar. Files are read on your device. Nothing syncs by itself.
+- **Dark mode:** tap the moon at the top.
 - **To change the design:** press Fork, then turn on Pages in your fork's Settings.
 - **Your data** stays on your device and does not sync. Save a backup from Settings now and then.
 

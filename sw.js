@@ -1,5 +1,5 @@
 /* opens without internet; newest version wins when online */
-const P = 'my-world:' + self.registration.scope + ':', V = P + 'c9a0ceac', FILES = ['./', 'manifest.webmanifest', 'icon.png', 'icon-180.png'];
+const P = 'my-world:' + self.registration.scope + ':', V = P + 'f6a1e78f', FILES = ['./', 'manifest.webmanifest', 'icon.png', 'icon-180.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith(P) && x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
